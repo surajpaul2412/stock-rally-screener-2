@@ -1,0 +1,6 @@
+{
+  "name": "Stock Rally Screener",
+  "description": "Real-time stock rally tracker and AI pattern analysis tool using Yahoo Finance and Gemini AI to predict intraday and next-day momentum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
